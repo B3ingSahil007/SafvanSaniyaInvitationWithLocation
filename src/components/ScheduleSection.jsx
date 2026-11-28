@@ -47,7 +47,7 @@ export default function ScheduleSection() {
 
   return (
     <section className="relative w-full max-w-md mx-auto pt-6 pb-12 px-6 bg-[#fbf7ee] text-[#4a3a30] select-none">
-      {/* Schedule of Events Heading */}
+      {/* Schedule of Events Heading & Timeline (Commented out)
       <div className="text-center mb-10">
         <div className="flex items-center justify-center gap-3 text-[#b58c54]">
           <span className="text-xl opacity-75">❧</span>
@@ -58,19 +58,15 @@ export default function ScheduleSection() {
         </div>
       </div>
 
-      {/* Interactive Timeline Container */}
       <div ref={timelineRef} className="relative w-full max-w-sm mx-auto my-6 px-4">
-        {/* Central Vertical Timeline Track */}
         <div className="absolute left-1/2 top-4 bottom-4 -translate-x-1/2 w-[1.5px] bg-[#ab9888]" />
 
-        {/* SCROLL-LINKED MOVING ROSE FLOWER MARKER */}
         <div
           className="absolute left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none transition-transform duration-200 ease-out"
           style={{
             top: `${flowerProgress * 90 + 5}%`,
           }}
         >
-          {/* Clean Realistic Rose Flower (No Pink Halo) */}
           <div className="relative flex items-center justify-center">
             <img
               src="/rose.webp"
@@ -80,7 +76,6 @@ export default function ScheduleSection() {
           </div>
         </div>
 
-        {/* Milestone Rows */}
         <div className="space-y-10 sm:space-y-12">
           {EVENTS.map((event, idx) => {
             const isActive = idx === activeIndex;
@@ -92,7 +87,6 @@ export default function ScheduleSection() {
                   isActive ? 'scale-[1.02]' : 'opacity-90'
                 }`}
               >
-                {/* Time (Left side) */}
                 <div className="w-[42%] text-right pr-6">
                   <span
                     className={`font-cormorant text-2xl sm:text-3xl font-medium tracking-wide transition-colors ${
@@ -103,7 +97,6 @@ export default function ScheduleSection() {
                   </span>
                 </div>
 
-                {/* Center Solid Diamond Milestone Pin */}
                 <div className="relative z-10 flex items-center justify-center">
                   <div
                     className={`w-3 h-3 rotate-45 bg-[#786151] transition-transform duration-300 ${
@@ -112,7 +105,6 @@ export default function ScheduleSection() {
                   />
                 </div>
 
-                {/* Event Name & Description (Right side) */}
                 <div className="w-[42%] text-left pl-6">
                   <h4
                     className={`font-cormorant text-xl sm:text-2xl font-normal transition-colors leading-tight ${
@@ -130,6 +122,7 @@ export default function ScheduleSection() {
           })}
         </div>
       </div>
+      */}
 
       {/* Location Section & Separator */}
       <div className="my-14 flex items-center justify-center gap-4 text-[#c7a46e]">
